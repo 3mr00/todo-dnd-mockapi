@@ -34,13 +34,14 @@ const Column: React.FC<ColumnProps> = ({
       sx={{
         flex: 1,
         minHeight: 500,
-        maxHeight: 600, // optional, to constrain the column height
+        maxHeight: 600,
         p: 2,
+        mb: { xs: 2, md: 0 },
         bgcolor: color,
         borderRadius: 3,
         display: "flex",
         flexDirection: "column",
-        overflow: "hidden", // hide horizontal overflow
+        overflow: "hidden",
       }}
     >
       {/* Column Header */}
